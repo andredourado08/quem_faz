@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Encontre profissionais em São José do Rio Preto, compare serviços e organize sua contratação.">
+  <meta name="theme-color" content="#062d4b">
+  <title>Quem Faz?! — Serviços em São José do Rio Preto</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/static.css">
+  <link rel="icon" type="image/png" href="imagens/favicon-maos.png">
+  <link rel="apple-touch-icon" href="imagens/favicon-maos.png">
+</head>
+<body>
+  <a class="skip-link" href="#app">Pular para o conteúdo</a>
+  <header class="topbar">
+    <nav class="container nav" aria-label="Navegação principal">
+      <a class="brand" href="#inicio" aria-label="Quem Faz — página inicial">
+        <img src="imagens/logomarca.jpeg" alt="Quem Faz?!" width="1600" height="533">
+      </a>
+      <button class="mobile-toggle" id="menuButton" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Abrir menu">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a class="nav-link" data-route="inicio" href="#inicio">Início</a>
+        <a class="nav-link" data-route="profissionais" href="#profissionais">Profissionais</a>
+        <a class="nav-link" data-route="conversas" href="#conversas">Conversas <span class="nav-count" data-conversation-count>0</span></a>
+        <a class="nav-link" data-route="favoritos" href="#favoritos">Favoritos</a>
+        <a class="nav-link" data-route="conta" href="#conta">Minha conta</a>
+        <a class="btn btn-nav" href="#criar-conta">Criar conta</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="app" tabindex="-1"></main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <img src="imagens/logomarca.jpeg" alt="Quem Faz?!" width="1600" height="533" loading="lazy">
+        <p>Conectando moradores de São José do Rio Preto a profissionais locais com simplicidade e confiança.</p>
+      </div>
+      <div class="footer-links">
+        <strong>Quem Faz?!</strong>
+        <a href="#profissionais">Encontrar profissionais</a>
+        <a href="#conversas">Minhas conversas</a>
+        <a href="#criar-conta?tipo=profissional">Divulgar meu trabalho</a>
+        <a href="#criar-conta">Criar conta</a>
+        <a href="#conta">Minha conta</a>
+      </div>
+      <div class="footer-links">
+        <strong>Informações</strong>
+        <a href="#termos">Termos de uso</a>
+        <a href="#privacidade">Privacidade</a>
+        <a href="#seguranca">Segurança e confiança</a>
+        <span>Quem Faz?! · Rio Preto · 2026</span>
+      </div>
+      <p class="footer-credit">
+        Desenvolvido por <a href="https://www.instagram.com/kdsolutions.br/" target="_blank" rel="noopener noreferrer" aria-label="Conheça a KD-Solutions no Instagram">KD-Solutions</a>
+      </p>
+    </div>
+  </footer>
+
+  <nav class="mobile-dock" aria-label="Navegação móvel">
+    <a data-route="inicio" href="#inicio"><span aria-hidden="true">⌂</span>Início</a>
+    <a data-route="profissionais" href="#profissionais"><span aria-hidden="true">⌕</span>Buscar</a>
+    <a data-route="conversas" href="#conversas"><span aria-hidden="true">◌</span>Conversas<i data-conversation-count>0</i></a>
+    <a data-route="conta" href="#conta"><span aria-hidden="true">◎</span>Conta</a>
+  </nav>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="assets/js/app.js" defer></script>
+</body>
+</html>
